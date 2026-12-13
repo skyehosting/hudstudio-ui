@@ -1,20 +1,20 @@
 {
-  "version": 9,
-  "created": "2026-12-13 05:31:05Z",
-  "notes": "0.14.1: smooth scene brightness (stops, 1.5 s blend, no fallback flips), deeper day colours, reflection gradient fixed",
-  "coreSha256": "d9483159e69a0ec89d88636522e6939997d9e8c695196ea454f3cc405afbb22d",
+  "version": 10,
+  "created": "2026-12-13 05:36:16Z",
+  "notes": "0.15.0: antenna markers (ships, suits) drawn at their live antennas in sync range; hologram exposure fix (restart once)",
+  "coreSha256": "f92df0731e036e6749c3b81d0b98209fc376f6f69a10292ada47e749a22105da",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
       "size": 303616,
-      "sha256": "9a960b3183bb2faf5518202455a5e1bc1401097497a742974806d3a401068ff3"
+      "sha256": "154ac339bbf5688ee336ffd27202bc43517b6b4bdc555db326e7b9cdc4e03250"
     },
     {
       "path": "code/HudStudio.dll",
       "target": "Core",
-      "size": 723456,
-      "sha256": "d9483159e69a0ec89d88636522e6939997d9e8c695196ea454f3cc405afbb22d"
+      "size": 728064,
+      "sha256": "f92df0731e036e6749c3b81d0b98209fc376f6f69a10292ada47e749a22105da"
     },
     {
       "path": "code/0Harmony.dll",
