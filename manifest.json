@@ -1,14 +1,14 @@
 {
-  "version": 12,
-  "created": "2026-12-13 05:53:34Z",
-  "notes": "0.15.2: flicker pass (tick fades, fill fades, marker cross-fade, halo steps, flicker probe), boost range on the speed gauge, visor glare removed (restart once)",
+  "version": 13,
+  "created": "2026-12-13 06:39:55Z",
+  "notes": "0.15.3: steady reflections (no transforms), flicker probe counts only visible changes",
   "coreSha256": "9f58c28cb91843b3f63068e5afd0b83ad486f3f2bbf1bad8c0bcce9a7d41a05f",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
-      "size": 308224,
-      "sha256": "56f19930d5668cb2ee7d9185c2e1eaa5db15223fd9814bf67654409116de5283"
+      "size": 310272,
+      "sha256": "df8f927bc379c0025d68dd489f5c843f13aa725571902655b3cde308dcacab37"
     },
     {
       "path": "code/HudStudio.dll",
