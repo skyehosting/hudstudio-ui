@@ -1,14 +1,14 @@
 {
-  "version": 5,
-  "created": "2026-12-13 04:16:33Z",
-  "notes": "Live-update test: flight orb sky half red",
+  "version": 6,
+  "created": "2026-12-13 04:16:58Z",
+  "notes": "Revert live-update test: flight orb sky back to blue",
   "coreSha256": "3a2c5d6a9e8ad66be7dc9574df6ca837557bef40a75f57b846468dfc7f836d0d",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
       "size": 294912,
-      "sha256": "4a9dc1f990299cbabb4b585b948c5430d083f25c12aa232b24718eed0e8f3c75"
+      "sha256": "9a0f984d3ec1175b6b45810e6c831d547e61605d08a0adde1731c4680e739027"
     },
     {
       "path": "code/HudStudio.dll",
