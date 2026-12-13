@@ -1,20 +1,20 @@
 {
-  "version": 7,
-  "created": "2026-12-13 04:24:28Z",
-  "notes": "0.13.1: Meridian ball darker at night, ball line visibility option, still reflection (restart once)",
-  "coreSha256": "aab86c2c42f5624bbf50c0cbe5e2d5e64f6d401c934a63e2bb8539c7190e2bc8",
+  "version": 8,
+  "created": "2026-12-13 04:52:26Z",
+  "notes": "0.14.0: ball follows scene brightness, glossy reflections, tick keylines, fuel and energy gauges, live updates via git refs (restart once)",
+  "coreSha256": "d9483159e69a0ec89d88636522e6939997d9e8c695196ea454f3cc405afbb22d",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
-      "size": 295424,
-      "sha256": "9952e385a95116a33f692ef4b1e61b14ba753640b01489d82d4bee3efbf04394"
+      "size": 302080,
+      "sha256": "d1adf63436620b871d5eaa71dfb157b6e38053f720f1fe4ef14b2e9d01fbf252"
     },
     {
       "path": "code/HudStudio.dll",
       "target": "Core",
-      "size": 717824,
-      "sha256": "aab86c2c42f5624bbf50c0cbe5e2d5e64f6d401c934a63e2bb8539c7190e2bc8"
+      "size": 723456,
+      "sha256": "d9483159e69a0ec89d88636522e6939997d9e8c695196ea454f3cc405afbb22d"
     },
     {
       "path": "code/0Harmony.dll",
