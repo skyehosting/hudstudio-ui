@@ -1,20 +1,20 @@
 {
-  "version": 13,
-  "created": "2026-12-13 06:39:55Z",
-  "notes": "0.15.3: steady reflections (no transforms), flicker probe counts only visible changes",
-  "coreSha256": "9f58c28cb91843b3f63068e5afd0b83ad486f3f2bbf1bad8c0bcce9a7d41a05f",
+  "version": 14,
+  "created": "2026-12-13 06:42:51Z",
+  "notes": "0.15.4: flight-path marker leans with speed (no jump to the edge on a small nudge) (restart once)",
+  "coreSha256": "feec3739b01c80d0723228d7d48b0984638db7fca4ef856610246b9d69890350",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
       "size": 310272,
-      "sha256": "df8f927bc379c0025d68dd489f5c843f13aa725571902655b3cde308dcacab37"
+      "sha256": "f82cf3b9d955b1a7ab5eabf04942d98edf05e296f6dc95e43cbdfeeea4263bff"
     },
     {
       "path": "code/HudStudio.dll",
       "target": "Core",
-      "size": 721408,
-      "sha256": "9f58c28cb91843b3f63068e5afd0b83ad486f3f2bbf1bad8c0bcce9a7d41a05f"
+      "size": 721920,
+      "sha256": "feec3739b01c80d0723228d7d48b0984638db7fca4ef856610246b9d69890350"
     },
     {
       "path": "code/0Harmony.dll",
