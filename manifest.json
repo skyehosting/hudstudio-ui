@@ -1,14 +1,14 @@
 {
-  "version": 4,
-  "created": "2026-12-13 02:11:52Z",
-  "notes": "0.13.0: Meridian suit HUD",
+  "version": 5,
+  "created": "2026-12-13 04:16:33Z",
+  "notes": "Live-update test: flight orb sky half red",
   "coreSha256": "3a2c5d6a9e8ad66be7dc9574df6ca837557bef40a75f57b846468dfc7f836d0d",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
       "size": 294912,
-      "sha256": "e7e08db89950bcd9036094c2ae3250948fe1c766cdb477a29cb6610814e51587"
+      "sha256": "4a9dc1f990299cbabb4b585b948c5430d083f25c12aa232b24718eed0e8f3c75"
     },
     {
       "path": "code/HudStudio.dll",
