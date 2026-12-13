@@ -1,20 +1,20 @@
 {
-  "version": 2,
-  "created": "2026-12-13 01:07:35Z",
-  "notes": "First live update: Meridian flight ball 0.12.3",
-  "coreSha256": "6944f8dfc90eab49ff55b07b9cc4888a58afdb019b343e556d640fe4fd23affd",
+  "version": 3,
+  "created": "2026-12-13 01:30:43Z",
+  "notes": "0.12.4: Meridian in the cockpit",
+  "coreSha256": "8b11f6a506299d2594c22f3961dd5ac42b741c71a196da7b7a6f835960c58439",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
       "size": 270848,
-      "sha256": "cd32ad8164df6d8069ca74f7ef1abf7cc914a374d6f52f178a0535a4dcf8df9c"
+      "sha256": "2cd142f63ade4172b1c94061dcbbf7a8fa868521ee337b77c901c279f88fdbf6"
     },
     {
       "path": "code/HudStudio.dll",
       "target": "Core",
-      "size": 715776,
-      "sha256": "6944f8dfc90eab49ff55b07b9cc4888a58afdb019b343e556d640fe4fd23affd"
+      "size": 716800,
+      "sha256": "8b11f6a506299d2594c22f3961dd5ac42b741c71a196da7b7a6f835960c58439"
     },
     {
       "path": "code/0Harmony.dll",
