@@ -1,20 +1,20 @@
 {
-  "version": 11,
-  "created": "2026-12-13 05:40:56Z",
-  "notes": "0.15.1: steady flight-path marker (3D easing, slower at low speed, face/rim gap) (restart once)",
-  "coreSha256": "59a257d3bb72c59eb63069a85458870bfce45999395966c697cbdc2e7985d57b",
+  "version": 12,
+  "created": "2026-12-13 05:53:34Z",
+  "notes": "0.15.2: flicker pass (tick fades, fill fades, marker cross-fade, halo steps, flicker probe), boost range on the speed gauge, visor glare removed (restart once)",
+  "coreSha256": "9f58c28cb91843b3f63068e5afd0b83ad486f3f2bbf1bad8c0bcce9a7d41a05f",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
-      "size": 303616,
-      "sha256": "7c929cf02d00d910abe140df6c3aca4b4e7ea65148da362049d5c95e9714bc83"
+      "size": 308224,
+      "sha256": "56f19930d5668cb2ee7d9185c2e1eaa5db15223fd9814bf67654409116de5283"
     },
     {
       "path": "code/HudStudio.dll",
       "target": "Core",
-      "size": 728576,
-      "sha256": "59a257d3bb72c59eb63069a85458870bfce45999395966c697cbdc2e7985d57b"
+      "size": 721408,
+      "sha256": "9f58c28cb91843b3f63068e5afd0b83ad486f3f2bbf1bad8c0bcce9a7d41a05f"
     },
     {
       "path": "code/0Harmony.dll",
