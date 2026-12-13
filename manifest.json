@@ -1,20 +1,20 @@
 {
-  "version": 3,
-  "created": "2026-12-13 01:30:43Z",
-  "notes": "0.12.4: Meridian in the cockpit",
-  "coreSha256": "8b11f6a506299d2594c22f3961dd5ac42b741c71a196da7b7a6f835960c58439",
+  "version": 4,
+  "created": "2026-12-13 02:11:52Z",
+  "notes": "0.13.0: Meridian suit HUD",
+  "coreSha256": "3a2c5d6a9e8ad66be7dc9574df6ca837557bef40a75f57b846468dfc7f836d0d",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
-      "size": 270848,
-      "sha256": "2cd142f63ade4172b1c94061dcbbf7a8fa868521ee337b77c901c279f88fdbf6"
+      "size": 294912,
+      "sha256": "e7e08db89950bcd9036094c2ae3250948fe1c766cdb477a29cb6610814e51587"
     },
     {
       "path": "code/HudStudio.dll",
       "target": "Core",
-      "size": 716800,
-      "sha256": "8b11f6a506299d2594c22f3961dd5ac42b741c71a196da7b7a6f835960c58439"
+      "size": 717824,
+      "sha256": "3a2c5d6a9e8ad66be7dc9574df6ca837557bef40a75f57b846468dfc7f836d0d"
     },
     {
       "path": "code/0Harmony.dll",
