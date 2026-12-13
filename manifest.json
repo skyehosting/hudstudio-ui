@@ -1,20 +1,20 @@
 {
-  "version": 6,
-  "created": "2026-12-13 04:16:58Z",
-  "notes": "Revert live-update test: flight orb sky back to blue",
-  "coreSha256": "3a2c5d6a9e8ad66be7dc9574df6ca837557bef40a75f57b846468dfc7f836d0d",
+  "version": 7,
+  "created": "2026-12-13 04:24:28Z",
+  "notes": "0.13.1: Meridian ball darker at night, ball line visibility option, still reflection (restart once)",
+  "coreSha256": "aab86c2c42f5624bbf50c0cbe5e2d5e64f6d401c934a63e2bb8539c7190e2bc8",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
-      "size": 294912,
-      "sha256": "9a0f984d3ec1175b6b45810e6c831d547e61605d08a0adde1731c4680e739027"
+      "size": 295424,
+      "sha256": "9952e385a95116a33f692ef4b1e61b14ba753640b01489d82d4bee3efbf04394"
     },
     {
       "path": "code/HudStudio.dll",
       "target": "Core",
       "size": 717824,
-      "sha256": "3a2c5d6a9e8ad66be7dc9574df6ca837557bef40a75f57b846468dfc7f836d0d"
+      "sha256": "aab86c2c42f5624bbf50c0cbe5e2d5e64f6d401c934a63e2bb8539c7190e2bc8"
     },
     {
       "path": "code/0Harmony.dll",
