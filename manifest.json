@@ -1,20 +1,20 @@
 {
-  "version": 14,
-  "created": "2026-12-13 06:42:51Z",
-  "notes": "0.15.4: flight-path marker leans with speed (no jump to the edge on a small nudge) (restart once)",
-  "coreSha256": "feec3739b01c80d0723228d7d48b0984638db7fca4ef856610246b9d69890350",
+  "version": 15,
+  "created": "2026-12-14 09:24:38Z",
+  "notes": "0.15.5: flight ball shows speed in your speedometer unit (m/s, km/h, mph) (restart once)",
+  "coreSha256": "662cf9175df56c93ef145827aacddd2ace289f4b24e1815f2d763e9c7b275109",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
-      "size": 310272,
-      "sha256": "f82cf3b9d955b1a7ab5eabf04942d98edf05e296f6dc95e43cbdfeeea4263bff"
+      "size": 310784,
+      "sha256": "3445799f24d30282a8cfbcbb56745870fec658ffd6d09417b03e8352d837c180"
     },
     {
       "path": "code/HudStudio.dll",
       "target": "Core",
-      "size": 721920,
-      "sha256": "feec3739b01c80d0723228d7d48b0984638db7fca4ef856610246b9d69890350"
+      "size": 724480,
+      "sha256": "662cf9175df56c93ef145827aacddd2ace289f4b24e1815f2d763e9c7b275109"
     },
     {
       "path": "code/0Harmony.dll",
