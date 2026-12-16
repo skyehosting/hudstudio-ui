@@ -1,20 +1,20 @@
 {
-  "version": 15,
-  "created": "2026-12-14 09:24:38Z",
-  "notes": "0.15.5: flight ball shows speed in your speedometer unit (m/s, km/h, mph) (restart once)",
-  "coreSha256": "662cf9175df56c93ef145827aacddd2ace289f4b24e1815f2d763e9c7b275109",
+  "version": 16,
+  "created": "2026-12-16 07:47:38Z",
+  "notes": "0.15.6: flight ball keeps its glare on top, weight bar (gravity, ship mass, weight) under the ball, compass only near a planet, deep-space ball out of gravity (restart once)",
+  "coreSha256": "83d99ddc079b6c7df40a11cb4f913fc83056a179a74c89002508e90b6bc60bd0",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
-      "size": 310784,
-      "sha256": "3445799f24d30282a8cfbcbb56745870fec658ffd6d09417b03e8352d837c180"
+      "size": 316928,
+      "sha256": "cd57755bcae674f658dccf29770df62dd7a120889a7eebe9bba74738c5c7cc0e"
     },
     {
       "path": "code/HudStudio.dll",
       "target": "Core",
-      "size": 724480,
-      "sha256": "662cf9175df56c93ef145827aacddd2ace289f4b24e1815f2d763e9c7b275109"
+      "size": 729600,
+      "sha256": "83d99ddc079b6c7df40a11cb4f913fc83056a179a74c89002508e90b6bc60bd0"
     },
     {
       "path": "code/0Harmony.dll",
