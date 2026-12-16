@@ -1,26 +1,26 @@
 {
-  "version": 18,
-  "created": "2026-12-16 09:55:45Z",
-  "notes": "0.16.0: HudStudio now updates everything live - one last restart, then every change (new UI and new game readings included) swaps in while you play",
-  "coreSha256": "60c4b14e6ee4aed21e108428d29cb12a4556b77b2d05b52cb24c5911193e4001",
+  "version": 19,
+  "created": "2026-12-16 20:44:28Z",
+  "notes": "0.16.1: Harmony 2.4.3 - the new engine goes live now; the new Harmony takes effect at the next start",
+  "coreSha256": "d3ec7f5e4207ece6f50316b5f8bd4e62a4e9c6ade71da893e9418f57cbd99c59",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
       "size": 1084416,
-      "sha256": "39dace09265b1e8247f1be8e96941e7e25a90daf111ab492fb0c7ad446c9fc9b"
+      "sha256": "ead204ec92e787c1e005dffe84a513d4e5cebfa6bdabc01670679df00dabacdc"
     },
     {
       "path": "code/HudStudio.dll",
       "target": "Core",
       "size": 20992,
-      "sha256": "60c4b14e6ee4aed21e108428d29cb12a4556b77b2d05b52cb24c5911193e4001"
+      "sha256": "d3ec7f5e4207ece6f50316b5f8bd4e62a4e9c6ade71da893e9418f57cbd99c59"
     },
     {
       "path": "code/0Harmony.dll",
       "target": "Harmony",
-      "size": 2085376,
-      "sha256": "817b0127f0f512122a0e0f8cab1d89c6431f6533898e473bbecdc61846cf945c"
+      "size": 2356224,
+      "sha256": "da13884801bebd9f640430ba2c21b3eebd5c75bea41a97d1c6bbdc546d99becb"
     }
   ]
 }
