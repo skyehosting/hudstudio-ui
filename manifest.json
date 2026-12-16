@@ -1,20 +1,20 @@
 {
-  "version": 17,
-  "created": "2026-12-16 08:32:53Z",
-  "notes": "0.15.7: out in space the flight ball\u0027s centre shows battery, hydrogen and ship mass (live, on the 0.15.6 core)",
-  "coreSha256": "83d99ddc079b6c7df40a11cb4f913fc83056a179a74c89002508e90b6bc60bd0",
+  "version": 18,
+  "created": "2026-12-16 09:55:45Z",
+  "notes": "0.16.0: HudStudio now updates everything live - one last restart, then every change (new UI and new game readings included) swaps in while you play",
+  "coreSha256": "60c4b14e6ee4aed21e108428d29cb12a4556b77b2d05b52cb24c5911193e4001",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
-      "size": 319488,
-      "sha256": "bf65c2c6e8ff3634c91d74ebd85f971b19d1b369a5a0834e57cb00cb2d0e6e57"
+      "size": 1084416,
+      "sha256": "39dace09265b1e8247f1be8e96941e7e25a90daf111ab492fb0c7ad446c9fc9b"
     },
     {
       "path": "code/HudStudio.dll",
       "target": "Core",
-      "size": 729600,
-      "sha256": "83d99ddc079b6c7df40a11cb4f913fc83056a179a74c89002508e90b6bc60bd0"
+      "size": 20992,
+      "sha256": "60c4b14e6ee4aed21e108428d29cb12a4556b77b2d05b52cb24c5911193e4001"
     },
     {
       "path": "code/0Harmony.dll",
