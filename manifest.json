@@ -1,14 +1,14 @@
 {
-  "version": 16,
-  "created": "2026-12-16 07:47:38Z",
-  "notes": "0.15.6: flight ball keeps its glare on top, weight bar (gravity, ship mass, weight) under the ball, compass only near a planet, deep-space ball out of gravity (restart once)",
+  "version": 17,
+  "created": "2026-12-16 08:32:53Z",
+  "notes": "0.15.7: out in space the flight ball\u0027s centre shows battery, hydrogen and ship mass (live, on the 0.15.6 core)",
   "coreSha256": "83d99ddc079b6c7df40a11cb4f913fc83056a179a74c89002508e90b6bc60bd0",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
-      "size": 316928,
-      "sha256": "cd57755bcae674f658dccf29770df62dd7a120889a7eebe9bba74738c5c7cc0e"
+      "size": 319488,
+      "sha256": "bf65c2c6e8ff3634c91d74ebd85f971b19d1b369a5a0834e57cb00cb2d0e6e57"
     },
     {
       "path": "code/HudStudio.dll",
