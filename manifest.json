@@ -1,14 +1,14 @@
 {
-  "version": 19,
-  "created": "2026-12-16 20:44:28Z",
-  "notes": "0.16.1: Harmony 2.4.3 - the new engine goes live now; the new Harmony takes effect at the next start",
+  "version": 20,
+  "created": "2026-12-17 00:09:24Z",
+  "notes": "0.16.2: the flight ball knows artificial gravity - compass only near planets, graphite horizon in a generator\u0027s field",
   "coreSha256": "d3ec7f5e4207ece6f50316b5f8bd4e62a4e9c6ade71da893e9418f57cbd99c59",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
-      "size": 1084416,
-      "sha256": "ead204ec92e787c1e005dffe84a513d4e5cebfa6bdabc01670679df00dabacdc"
+      "size": 1087488,
+      "sha256": "b97a2350a29c642cf61e5458241c8da0cbb2f328405649b07aa7c28ea5591243"
     },
     {
       "path": "code/HudStudio.dll",
