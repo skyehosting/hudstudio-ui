@@ -1,14 +1,14 @@
 {
-  "version": 20,
-  "created": "2026-12-17 00:09:24Z",
-  "notes": "0.16.2: the flight ball knows artificial gravity - compass only near planets, graphite horizon in a generator\u0027s field",
+  "version": 21,
+  "created": "2026-12-17 04:54:36Z",
+  "notes": "0.16.3: flight warnings - a countdown to the last moment a heavy ship can pull up out of a planet\u0027s gravity, and the time to a full stop",
   "coreSha256": "d3ec7f5e4207ece6f50316b5f8bd4e62a4e9c6ade71da893e9418f57cbd99c59",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
-      "size": 1087488,
-      "sha256": "b97a2350a29c642cf61e5458241c8da0cbb2f328405649b07aa7c28ea5591243"
+      "size": 1128960,
+      "sha256": "d77c283c3a6f096cb80d029ade9d47fed26e4fd41358d688a4b5b93a08736c63"
     },
     {
       "path": "code/HudStudio.dll",
