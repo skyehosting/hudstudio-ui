@@ -1,14 +1,14 @@
 {
-  "version": 22,
-  "created": "2026-12-17 05:04:23Z",
-  "notes": "0.16.4: the flight ball shows only what it uses, the roll counts one turn at a time, and ball lines are 10% by default",
+  "version": 23,
+  "created": "2026-12-17 20:36:38Z",
+  "notes": "0.16.5: memory leaks found and fixed - the HUD no longer uses more and more memory the longer you play",
   "coreSha256": "d3ec7f5e4207ece6f50316b5f8bd4e62a4e9c6ade71da893e9418f57cbd99c59",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
-      "size": 1131520,
-      "sha256": "b71b81bd968ccb3afea2ed4249a671f86529342b7e34198b46eec75998be06b0"
+      "size": 1145856,
+      "sha256": "85cb895a09d24fedada6bafea28c1374c8568fe48a33bcd4a03c32a1a32a3783"
     },
     {
       "path": "code/HudStudio.dll",
