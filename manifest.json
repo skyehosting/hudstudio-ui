@@ -1,14 +1,14 @@
 {
-  "version": 21,
-  "created": "2026-12-17 04:54:36Z",
-  "notes": "0.16.3: flight warnings - a countdown to the last moment a heavy ship can pull up out of a planet\u0027s gravity, and the time to a full stop",
+  "version": 22,
+  "created": "2026-12-17 05:04:23Z",
+  "notes": "0.16.4: the flight ball shows only what it uses, the roll counts one turn at a time, and ball lines are 10% by default",
   "coreSha256": "d3ec7f5e4207ece6f50316b5f8bd4e62a4e9c6ade71da893e9418f57cbd99c59",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
-      "size": 1128960,
-      "sha256": "d77c283c3a6f096cb80d029ade9d47fed26e4fd41358d688a4b5b93a08736c63"
+      "size": 1131520,
+      "sha256": "b71b81bd968ccb3afea2ed4249a671f86529342b7e34198b46eec75998be06b0"
     },
     {
       "path": "code/HudStudio.dll",
