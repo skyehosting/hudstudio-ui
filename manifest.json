@@ -1,14 +1,14 @@
 {
-  "version": 24,
-  "created": "2026-12-19 00:53:43Z",
-  "notes": "0.16.6: when to let go before the ground (LET GO IN ...), and LEVEL OUT when a tilted ship can\u0027t stop",
+  "version": 25,
+  "created": "2026-12-19 00:55:40Z",
+  "notes": "0.16.6: when to let go before the ground (LET GO IN ...), now switched on",
   "coreSha256": "d3ec7f5e4207ece6f50316b5f8bd4e62a4e9c6ade71da893e9418f57cbd99c59",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
       "size": 1171968,
-      "sha256": "1a3f057ab379211aaebf46c9dc16f53d5af2d85971bb353a0ce5af407cbcbae0"
+      "sha256": "aecfa131607aa56ee1b80766ee73bb5d933f19f57b5d7bc710c5499b2e9205e5"
     },
     {
       "path": "code/HudStudio.dll",
