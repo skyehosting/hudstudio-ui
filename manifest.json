@@ -1,14 +1,14 @@
 {
-  "version": 25,
-  "created": "2026-12-19 00:55:40Z",
-  "notes": "0.16.6: when to let go before the ground (LET GO IN ...), now switched on",
+  "version": 26,
+  "created": "2026-12-19 03:50:02Z",
+  "notes": "Ground warning: tells you if you can still pull up, how long you have, or how fast you will hit. Counts thrust changing with the air.",
   "coreSha256": "d3ec7f5e4207ece6f50316b5f8bd4e62a4e9c6ade71da893e9418f57cbd99c59",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
-      "size": 1171968,
-      "sha256": "aecfa131607aa56ee1b80766ee73bb5d933f19f57b5d7bc710c5499b2e9205e5"
+      "size": 1186816,
+      "sha256": "65343caeda2643bd74724aef2ee936fb3065be2cd636291578aa2e755ca0c732"
     },
     {
       "path": "code/HudStudio.dll",
