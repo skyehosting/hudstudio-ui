@@ -1,14 +1,14 @@
 {
-  "version": 27,
-  "created": "2026-12-20 00:33:03Z",
-  "notes": "GPS markers: a colour for every marker type and every personal marker, a priority order for merged markers, and a list of what a merged marker holds when you look at it. Contracts and fast travel points show again.",
+  "version": 28,
+  "created": "2026-12-20 03:31:32Z",
+  "notes": "GPS markers: a ship\u0027s marker stays on its ship, one marker per player, and markers of other sectors can be hidden or dimmed.",
   "coreSha256": "d3ec7f5e4207ece6f50316b5f8bd4e62a4e9c6ade71da893e9418f57cbd99c59",
   "files": [
     {
       "path": "code/HudStudio.Views.dll",
       "target": "Views",
-      "size": 1236992,
-      "sha256": "8fb396d8ffe4b88fe857abf71f4747d7b094217d7cfd77d8cc8489f10f0e08a3"
+      "size": 1272832,
+      "sha256": "260037013d6d5abbbcf5f90c3a6f9201da3e7afb9a0b443d50e74857c74ddaad"
     },
     {
       "path": "code/HudStudio.dll",
